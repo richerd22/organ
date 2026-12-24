@@ -1,0 +1,72 @@
+{
+ "title": "The Organ: ballpark organs, the Charge fanfare and walk-up songs, explained",
+ "description": "A cited guide to music at the game: the first ballpark organ, Gladys Goodding, who wrote Charge, Nancy Faust and walk-up songs, the seventh-inning stretch, organists thrown out by umpires, and who still plays.",
+ "paths": [
+  {
+   "who": "Goes to games",
+   "title": "The songs",
+   "blurb": "The fanfare, the stretch, the closer's entrance and where each one came from.",
+   "slugs": [
+    "charge",
+    "ballgame",
+    "walkup"
+   ]
+  },
+  {
+   "who": "Plays keys",
+   "title": "The instrument",
+   "blurb": "Metal wheels, a government lawsuit and a pipe organ hung from the roof.",
+   "slugs": [
+    "hammond",
+    "arenas",
+    "now"
+   ]
+  },
+  {
+   "who": "Likes an argument",
+   "title": "The disputes",
+   "blurb": "Who was first, who got ejected, and who tried to collect on six notes.",
+   "slugs": [
+    "first",
+    "ejected",
+    "money"
+   ]
+  },
+  {
+   "who": "Came for the people",
+   "title": "The players",
+   "blurb": "The organist a neighbor sued, and the one who gave every batter a song.",
+   "slugs": [
+    "goodding",
+    "faust",
+    "world"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who played the first organ at a baseball game?",
+   "a": "Ray Nelson, before a Chicago Cubs game at Wrigley Field on April 26, 1941. It was the first at a major league game. The organ was gone after two days."
+  },
+  {
+   "q": "Who wrote the Charge fanfare?",
+   "a": "The best evidence points to Tommy Walker, a student at the University of Southern California, in the fall of 1946."
+  },
+  {
+   "q": "Who invented walk-up music?",
+   "a": "Nancy Faust of the Chicago White Sox usually gets the credit, from 1970. Gladys Goodding was playing favorite tunes for particular Dodgers in the 1940s, and the Seattle Mariners had a recording for every hitter by 1993."
+  },
+  {
+   "q": "Has an umpire ever thrown out an organist?",
+   "a": "Yes. Wilbur Snapp was ejected in Clearwater, Florida, in 1985 for playing Three Blind Mice, and Lambert Bartak in Omaha in 1988 for the Mickey Mouse Club theme."
+  },
+  {
+   "q": "How many MLB teams still have an organist?",
+   "a": "SFGate counted nine with a full-time organist in 2023. Looser counts have run from just under to just over half of the 30 teams."
+  },
+  {
+   "q": "Why do they play organs at hockey games?",
+   "a": "Rinks used organs for skating, and hockey has gaps to fill. The Minneapolis Arena had one for skating and hockey intermissions by October 1928, before any big league ballpark."
+  }
+ ]
+}

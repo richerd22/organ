@@ -1,0 +1,74 @@
+[
+ {
+  "term": "Tonewheel",
+  "definition": "A spinning metal wheel with a bumpy edge. Turning next to a magnetic pickup, it makes one pitch of a Hammond organ.",
+  "section": "hammond",
+  "source_url": "https://help.apple.com/logicpro-instruments/mac/10.1/en.lproj/lgsia12cf53.html"
+ },
+ {
+  "term": "Drawbar",
+  "definition": "A slider that adds more or less of one harmonic to an organ's sound.",
+  "section": "hammond",
+  "source_url": "https://en.wikipedia.org/wiki/Hammond_organ"
+ },
+ {
+  "term": "Leslie speaker",
+  "definition": "A cabinet with a spinning horn and drum that makes an organ's sound swirl. Named after Don Leslie.",
+  "section": "hammond",
+  "source_url": "https://www.soundonsound.com/techniques/synthesizing-rest-hammond-organ-part-1"
+ },
+ {
+  "term": "Manual",
+  "definition": "A keyboard played with the hands. The Hammond Model A has two and the Chicago Stadium organ had six.",
+  "section": "hammond",
+  "source_url": "https://music.si.edu/node/1475"
+ },
+ {
+  "term": "Console",
+  "definition": "The part of an organ the player sits at: keyboards, pedals and controls. The sound can come from somewhere else.",
+  "section": "arenas",
+  "source_url": "https://pipeorgandatabase.org/instruments/36573"
+ },
+ {
+  "term": "Rank",
+  "definition": "One full set of organ pipes with the same tone. The Chicago Stadium organ had 51.",
+  "section": "arenas",
+  "source_url": "https://pipeorgandatabase.org/stoplists/28379"
+ },
+ {
+  "term": "Blower",
+  "definition": "The motor-driven fan that supplies a pipe organ with air. Chicago Stadium's was 100 horsepower.",
+  "section": "arenas",
+  "source_url": "https://journals.shareok.org/theatreorgan/article/download/3914/3893/3847"
+ },
+ {
+  "term": "Unit organ",
+  "definition": "The theater type of pipe organ, in which one set of pipes is shared between several stops.",
+  "section": "arenas",
+  "source_url": "https://journals.shareok.org/theatreorgan/article/download/3914/3893/3847"
+ },
+ {
+  "term": "Ejection",
+  "definition": "An umpire's order to leave the game. Usually for players and managers, now and then for the music.",
+  "section": "ejected",
+  "source_url": "https://bleacherreport.com/articles/1283126-umpires-ejection-of-three-blind-mice-deejay-was-historically-correct-call"
+ },
+ {
+  "term": "Three Blind Mice",
+  "definition": "A nursery tune used to insult umpires and referees since there were three of them.",
+  "section": "ejected",
+  "source_url": "https://sabr.org/content/ebbets-field"
+ },
+ {
+  "term": "Mickey Mouse call",
+  "definition": "A slang insult for a poor decision. Lambert Bartak's son said his father had never heard of it.",
+  "section": "ejected",
+  "source_url": "https://m.washingtontimes.com/topics/jim-bartak/"
+ },
+ {
+  "term": "Crew chief",
+  "definition": "The umpire in charge of the others at a game.",
+  "section": "ejected",
+  "source_url": "https://bleacherreport.com/articles/1283126-umpires-ejection-of-three-blind-mice-deejay-was-historically-correct-call"
+ }
+]

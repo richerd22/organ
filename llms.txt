@@ -1,0 +1,73 @@
+# The Organ: ballpark organs, the Charge fanfare and walk-up songs, explained
+
+> A cited guide to music at the game: the first ballpark organ, Gladys Goodding, who wrote Charge, Nancy Faust and walk-up songs, the seventh-inning stretch, organists thrown out by umpires, and who still plays.
+
+An independent cited guide, 16,870 words, 228 sources, updated December 2026. Not affiliated with any team, league or company. General information, not legal advice: https://organ.cold.fyi/about/
+
+## Sections
+- [Who played the first organ at a ballgame?](https://organ.cold.fyi/first/): Ray Nelson, at Wrigley Field in Chicago, on April 26, 1941. He had to stop before the radio broadcast began, and the organ was gone after two days. The Cubs did not have another until 1967. Indoor sports got there first. The Minneapolis Arena had an organ for skating and hockey intermissions installed in October 1928, and Chicago Stadium opened a monster with a 100-horsepower blower in 1929.
+- [Who was Gladys Goodding?](https://organ.cold.fyi/goodding/): She was the organist at Ebbets Field in Brooklyn from 1942 until the Dodgers left in 1957, and at Madison Square Garden for a quarter of a century. She came out of silent movie theaters. In her first Dodgers season she needled three umpires and was taken to court by a neighbor. At the last game in Brooklyn she played a string of farewell songs, and witnesses disagree about which ones.
+- [Who wrote the "Charge!" fanfare?](https://organ.cold.fyi/charge/): The best evidence points to Tommy Walker, a student at the University of Southern California, in the fall of 1946. It went national in 1959, when the Los Angeles Dodgers sold 20,000 toy trumpets that played it and then reached the World Series. In 2011 a Florida musician sued for royalties, saying he had written it in 1978. USC had sheet music from 1955.
+- [How does a stadium organ work?](https://organ.cold.fyi/hammond/): The classic ballpark organ was a Hammond, an electric instrument patented in 1934 that makes its notes with spinning metal wheels. It sends out an electrical signal, so it can be wired straight into the stadium loudspeakers. In the 1930s the American government spent two years arguing with Hammond about whether it sounded like a pipe organ. Most of the organs you hear at games now are digital, and the person playing often wears a headset.
+- [Why did hockey rinks have organs?](https://organ.cold.fyi/arenas/): Rinks had organs for skating, and arenas wanted one that could follow a game the way movie organs followed a film. Chicago Stadium got the giant in 1929, with six keyboards and thousands of pipes hung in the roof. It is usually called the first organ in a sports arena, and it wasn't. The Minneapolis Arena had a Wurlitzer, meant for skating and hockey intermissions, installed the October before. The Chicago pipes were destroyed in storage, and the console is in a museum in Phoenix.
+- [Why do people sing in the seventh inning?](https://organ.cold.fyi/ballgame/): The stretch is older than the song, and the song is older than the habit of singing it there. Fans were standing up in the middle of the seventh by the 1880s, and probably earlier. *Take Me Out to the Ball Game* came out in 1908, but nobody has found it being played at a ballpark before 1934. The mass sing-along that everyone copies dates from 1976, when a White Sox announcer was put on the loudspeakers by his boss. The claims for President Taft and for a college coach with a restless student section are much weaker.
+- [Who invented walk-up music?](https://organ.cold.fyi/faust/): Nancy Faust, the White Sox organist from 1970 to 2010, usually gets the credit, and she has the best claim to the idea of one song for one batter as a running act. She was not the first organist to play songs for particular players. Gladys Goodding was doing it in Brooklyn in the 1940s. The modern version, with a recording for every hitter, is usually traced to the Seattle Mariners by 1993. Players choosing their own came a little later, one request at a time.
+- [How do walk-up songs work?](https://organ.cold.fyi/walkup/): The player picks a song, sends it in, and somebody in a booth plays a few seconds of it as he walks to the plate. The pitch clock has cut it to about 8 to 10 seconds of usable music. Relief pitchers get longer, which is why the best-known entrances belong to them. Several of the famous ones were not the player's idea, and at least one player hated his. The best remembered include a heavy metal hit, a saxophone ballad and a song for toddlers.
+- [Can an organist be thrown out of a game?](https://organ.cold.fyi/ejected/): Yes, and at least two have been, both in the minor leagues. Wilbur Snapp went in 1985 for "Three Blind Mice" and Lambert Bartak in 1988 for the "Mickey Mouse Club" theme. An intern with a sound clip joined them in 2012. A Cincinnati organist may have beaten them all by a couple of decades, but the evidence for that is his obituary.
+- [Is there organ music at games outside the United States?](https://organ.cold.fyi/world/): Yes, in Canada, where Montreal has had well-known organists in both hockey and baseball. In Japan and South Korea the job of filling the quiet parts goes to the crowd, which sings a separate song for each batter. Japan does it with trumpets and drums. Korea's songs were so often borrowed from pop hits that 21 songwriters took a team to court, and the result was more complicated than the version usually told in English.
+- [Who pays for the music at a game?](https://organ.cold.fyi/money/): The team or the building pays, through yearly licenses from the groups that represent songwriters. Those licenses cover the organist and the loudspeakers alike. In the United States the money goes to the people who wrote the song, and the singer and the record label generally get nothing from the stadium. A dispute over the same kind of license is why the first organ at Wrigley Field had to stop before the game began. This is general information, not legal advice.
+- [Which teams still have an organist?](https://organ.cold.fyi/now/): In baseball, somewhere between nine and a bit over half of the 30 major league teams, depending on who counted and what they counted. In hockey it was most of the league at the last published count, in 2022. The organ nearly went out in the early 2000s, came back, and is still being cut in some buildings while others hire. The players who have the job now tend to take requests by phone.
+
+## Tools and data
+- Stadium organists, past and present: https://organ.cold.fyi/organists/ (data https://organ.cold.fyi/organists.json)
+- Stadium songs and where they started: https://organ.cold.fyi/stadium-songs/ (data https://organ.cold.fyi/songs.json)
+- Organs in ballparks and arenas: https://organ.cold.fyi/stadium-organs/ (data https://organ.cold.fyi/organs.json)
+- https://organ.cold.fyi/sections.json, https://organ.cold.fyi/sources.json, https://organ.cold.fyi/timeline.json
+- Everything on one page: https://organ.cold.fyi/all/
+
+## Sister guides
+- https://animatronic.cold.fyi/ - The Animatronic: who built the robots and why they stopped
+- https://ghostlight.cold.fyi/ - The Ghost Light: why theaters are afraid of the dark
+- https://announcer.cold.fyi/ - The Announcer: the voices of trains, airports and clocks
+- https://ringtone.cold.fyi/ - The Ringtone: how a phone got its noise
+- https://deepdive.cold.fyi/ - Deepdive: every deep dive in one pool
+- https://click.cold.fyi/ - The Click: how music, film and shows keep time
+- https://horn.cold.fyi/ - The Horn: how horns work and what they mean
+- https://mirrorball.cold.fyi/ - The Mirror Ball: how mirror balls work
+- https://banned.cold.fyi/ - Banned in Boston: strange Massachusetts laws, checked
+- https://laugh.cold.fyi/ - The Laugh: how laugh tracks and audiences work
+- https://countdown.cold.fyi/ - The Countdown: why we count backward
+- https://jingle.cold.fyi/ - The Jingle: how radio jingles work
+- https://truck.cold.fyi/ - The Truck: how ice cream truck music works
+- https://testcard.cold.fyi/ - The Test Card: what TV showed when nothing was on
+- https://chime.cold.fyi/ - The Chime: how short sounds work
+- https://library.cold.fyi/ - The Library: how library music works
+- https://hold.cold.fyi/ - The Hold: how hold music works
+- https://mic.cold.fyi/ - The Mic: how microphones work
+- https://fog.cold.fyi/ - The Fog: how stage fog and haze work
+- https://alarm.cold.fyi/ - The Alarm: how cities raise the alarm
+- https://rider.cold.fyi/ - The Rider: what's really in an artist rider
+- https://screen.cold.fyi/ - The Screen: how screens and show visuals work
+- https://tape.cold.fyi/ - The Tape: how magnetic tape works
+- https://neon.cold.fyi/ - The Neon: how signs light up the world
+- https://merch.cold.fyi/ - The Merch: the band t-shirt economy
+- https://split.cold.fyi/ - The Split: how a song gets paid
+- https://flyer.cold.fyi/ - The Flyer: gig posters and party flyers
+- https://stack.cold.fyi/ - The Stack: how sound systems work
+- https://run.cold.fyi/ - The Run: how touring works
+- https://exit.cold.fyi/ - The Exit: the American highway exit and the strip mall
+- https://finale.cold.fyi/ - The Finale: how fireworks work
+- https://beam.cold.fyi/ - The Beam: how lasers work
+- https://noise.cold.fyi/ - The Noise: every sound in a city
+- https://wristband.cold.fyi/ - The Wristband: how music festivals work
+- https://showfile.cold.fyi/ - The Show File: how a dance music show is made
+- https://flip.cold.fyi/ - The Flip: how sampling works
+- https://groove.cold.fyi/ - The Groove: how a vinyl record is made
+- https://radiowheel.cold.fyi/ - The Radio Wheel: every GTA radio station, song and talk show
+- https://polo.cold.fyi/ - Polo: how Coachella works
+- https://lastcall.cold.fyi/ - Last Call: how nightlife works
+- https://tickets.cold.fyi/ - The Ticket: how a concert ticket gets from artist to fan
+- https://airwaves.cold.fyi/ - The Airwaves: every radio signal over a city
+- https://streetcode.cold.fyi/ - Street Code: every mark on the street
+- https://works.cold.fyi/ - How a City Works: the systems under every street
+- https://penamnesty.cold.fyi/ - The Pens Went Away: pharma swag

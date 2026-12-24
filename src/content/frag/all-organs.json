@@ -1,0 +1,130 @@
+[
+ {
+  "name": "Wrigley Field organ",
+  "venue": "Wrigley Field",
+  "place": "Chicago, Illinois",
+  "year": "1941",
+  "kind": "Pipe",
+  "detail": "Used for two days. Reported as a pipe organ, though no builder is named.",
+  "source_url": "https://www.nationalgeographic.com/history/article/eighty-years-ago-player-made-baseball-history-organ-player"
+ },
+ {
+  "name": "County Stadium Hammond",
+  "venue": "Milwaukee County Stadium",
+  "place": "Milwaukee, Wisconsin",
+  "year": "1954",
+  "kind": "Electric",
+  "detail": "Brought from Boston by the Braves and kept in a makeshift loft in the mezzanine behind first base.",
+  "source_url": "https://sabr.org/node/30733"
+ },
+ {
+  "name": "Barton pipe organ",
+  "venue": "Chicago Stadium",
+  "place": "Chicago, Illinois",
+  "year": "1929",
+  "kind": "Pipe",
+  "detail": "Six manuals, 51 ranks and 3,663 pipes. The pipes were wrecked in 1996 and the console is in a Phoenix museum.",
+  "source_url": "https://journals.shareok.org/theatreorgan/article/download/1636/1615"
+ },
+ {
+  "name": "Hammond organ",
+  "venue": "Ebbets Field",
+  "place": "Brooklyn, New York",
+  "year": "1942",
+  "kind": "Electric",
+  "detail": "Installed in May 1942 and played by Gladys Goodding.",
+  "source_url": "https://sabr.org/journal/article/gladys-goodding-ebbets-field-organ-queen/"
+ },
+ {
+  "name": "Hammond Colonnade",
+  "venue": "Yankee Stadium",
+  "place": "New York, New York",
+  "kind": "Electric",
+  "detail": "Eddie Layton's instrument, wired straight into the public address amplifiers.",
+  "source_url": "https://local802afm.org/allegro/articles/the-star-of-the-stadium"
+ },
+ {
+  "name": "Hammond organ",
+  "venue": "Rosenblatt Stadium",
+  "place": "Omaha, Nebraska",
+  "year": "1947",
+  "kind": "Electric",
+  "detail": "Played by Lambert Bartak. The Associated Press dates the instrument to 1947.",
+  "source_url": "https://www.foxnews.com/sports/lambert-bartak-longtime-former-organist-for-college-world-series-in-omaha-dies-at-age-94"
+ },
+ {
+  "name": "Hammond organ",
+  "venue": "Crosley Field",
+  "place": "Cincinnati, Ohio",
+  "kind": "Electric",
+  "detail": "Ronnie Dale played it for 14 years. It is now in private hands.",
+  "source_url": "https://www.wvxu.org/post/oki-wanna-know-who-plays-organ-gabp"
+ },
+ {
+  "name": "Roland Atelier AT-900",
+  "venue": "White Sox ballpark",
+  "place": "Chicago, Illinois",
+  "kind": "Digital",
+  "detail": "Played by Lori Moreland. It can also bark.",
+  "source_url": "https://www.wfmt.com/2018/09/06/meet-organist-lori-moreland-one-of-the-chicago-white-soxs-most-valuable-players/"
+ },
+ {
+  "name": "Roland Atelier",
+  "venue": "Honda Center",
+  "place": "Anaheim, California",
+  "kind": "Digital",
+  "detail": "The Ducks' organ, similar to the one then at Dodger Stadium.",
+  "source_url": "https://www.nhl.com/ducks/news/organist-imber-infuses-ducks-games-at-honda-center-with-delightful-ton-289272682"
+ },
+ {
+  "name": "Yamaha organ",
+  "venue": "Target Field",
+  "place": "Minneapolis, Minnesota",
+  "year": "2010",
+  "kind": "Electric",
+  "detail": "Two 44-note keyboards and 13 pedals. It came over from the Metrodome.",
+  "source_url": "https://www.minnesotaorchestra.org/stories/take-me-out-to-the-ballgame"
+ },
+ {
+  "name": "Hammond SKX Pro",
+  "venue": "St. Paul Saints ballpark",
+  "place": "St. Paul, Minnesota",
+  "kind": "Digital",
+  "detail": "Replaced a Hammond SK1.",
+  "source_url": "https://artists.hammondorganco.com/?p=44194"
+ },
+ {
+  "name": "Wurlitzer pipe organ",
+  "venue": "LA Kings Iceland",
+  "place": "Paramount, California",
+  "year": "1941",
+  "kind": "Pipe",
+  "detail": "A skating rink organ, played at the 2022 reopening by the Kings' music director.",
+  "source_url": "https://defector.com/the-stadium-organ-is-alive-and-as-goofy-as-ever"
+ },
+ {
+  "name": "Roland AT-900",
+  "venue": "Madison Square Garden",
+  "place": "New York, New York",
+  "kind": "Digital",
+  "detail": "Replaced a keyboard. Ray Castoldi plays it for the Knicks and Rangers.",
+  "source_url": "https://arenadigest.com/?p=5002"
+ },
+ {
+  "name": "Stadium organ",
+  "venue": "Dodger Stadium",
+  "place": "Los Angeles, California",
+  "kind": "Digital",
+  "detail": "The Ducks' Roland Atelier was described as similar to the one here.",
+  "source_url": "https://www.nhl.com/ducks/news/organist-imber-infuses-ducks-games-at-honda-center-with-delightful-ton-289272682"
+ },
+ {
+  "name": "Wurlitzer pipe organ",
+  "venue": "Minneapolis Arena",
+  "place": "Minneapolis, Minnesota",
+  "year": "1928",
+  "kind": "Pipe",
+  "detail": "Three keyboards. Completed in October 1928 for roller and ice skating and hockey intermissions. The earliest arena organ in this list.",
+  "source_url": "https://thediapason.com/sites/diapason/files/192812TheDiapason.pdf"
+ }
+]

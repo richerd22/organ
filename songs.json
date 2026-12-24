@@ -1,0 +1,386 @@
+[
+ {
+  "name": "Take Me Out to the Ball Game",
+  "artist": "Jack Norworth and Albert Von Tilzer",
+  "year": "1934",
+  "kind": "Tradition",
+  "where": "Los Angeles, then St. Louis",
+  "detail": "First known ballpark playing. The mass sing-along dates from 1976 in Chicago.",
+  "source_url": "https://tscpl.org/articles/take-me-out-to-the-ball-game"
+ },
+ {
+  "name": "Chiapanecas",
+  "artist": "Mexican folk song",
+  "year": "1940s",
+  "kind": "Tradition",
+  "where": "Ebbets Field, Brooklyn",
+  "detail": "Gladys Goodding's seventh-inning clap-along.",
+  "source_url": "https://sabr.org/journal/article/gladys-goodding-ebbets-field-organ-queen/"
+ },
+ {
+  "name": "Three Blind Mice",
+  "year": "1942",
+  "kind": "Joke",
+  "where": "Ebbets Field, Brooklyn",
+  "detail": "Played by Gladys Goodding for the umpires. It later got Wilbur Snapp and Derek Dye ejected.",
+  "source_url": "https://sabr.org/research/gladys-goodding-ebbets-field-organ-queen"
+ },
+ {
+  "name": "Dark Eyes",
+  "year": "1945",
+  "kind": "Walk-up",
+  "where": "Ebbets Field, Brooklyn",
+  "detail": "Mickey Owen's choice.",
+  "source_url": "https://sabr.org/journal/article/gladys-goodding-ebbets-field-organ-queen/"
+ },
+ {
+  "name": "Intermezzo",
+  "year": "1945",
+  "kind": "Walk-up",
+  "where": "Ebbets Field, Brooklyn",
+  "detail": "Joe Medwick's request. He was the first player to ask Gladys Goodding for one.",
+  "source_url": "https://sabr.org/journal/article/gladys-goodding-ebbets-field-organ-queen/"
+ },
+ {
+  "name": "Charge",
+  "kind": "Rally",
+  "artist": "Tommy Walker",
+  "year": "1946",
+  "where": "USC football",
+  "detail": "Six notes and a shout, credited to Tommy Walker.",
+  "source_url": "https://vault.si.com/vault/1990/11/12/give-him-credit-for-the-charge-tommy-walker-converted-six-notes-into-a-famous-fanfare"
+ },
+ {
+  "name": "Follow the Dodgers",
+  "kind": "Tradition",
+  "artist": "Gladys Goodding",
+  "year": "1947",
+  "where": "Ebbets Field",
+  "detail": "The Dodgers' theme, by their own organist.",
+  "source_url": "https://sabr.org/journal/article/gladys-goodding-ebbets-field-organ-queen/"
+ },
+ {
+  "name": "Paper Doll",
+  "year": "1947",
+  "kind": "Walk-up",
+  "where": "Ebbets Field, Brooklyn",
+  "detail": "For a visiting pitcher, Red Barrett.",
+  "source_url": "https://sabr.org/journal/article/gladys-goodding-ebbets-field-organ-queen/"
+ },
+ {
+  "name": "Auld Lang Syne",
+  "kind": "Tradition",
+  "year": "1952",
+  "where": "Ebbets Field",
+  "detail": "Goodding's closer when the 1952 World Series was lost and when the Dodgers left.",
+  "source_url": "https://sabr.org/journal/article/gladys-goodding-ebbets-field-organ-queen/"
+ },
+ {
+  "name": "California, Here I Come",
+  "kind": "Joke",
+  "year": "1957",
+  "where": "Ebbets Field",
+  "detail": "Played at the last Dodgers game in Brooklyn, before or after it depending on the witness.",
+  "source_url": "https://sabr.org/journal/article/gladys-goodding-ebbets-field-organ-queen/"
+ },
+ {
+  "name": "Won't You Come Home, Bill Bailey",
+  "year": "1963",
+  "kind": "Entrance",
+  "where": "Minnesota",
+  "detail": "For the Twins reliever Bill Dailey.",
+  "source_url": "https://www.mlb.com/news/how-sparky-lyle-launched-closer-entrance-music/c-272813672"
+ },
+ {
+  "name": "I Feel the Earth Move",
+  "year": "1970s",
+  "kind": "Joke",
+  "where": "Comiskey Park, Chicago",
+  "detail": "For Frank Howard, who was very large.",
+  "source_url": "https://www.mlb.com/cut4/the-complete-history-of-the-walk-up-song"
+ },
+ {
+  "name": "Jesus Christ Superstar",
+  "year": "1972",
+  "kind": "Walk-up",
+  "where": "Comiskey Park, Chicago",
+  "detail": "Nancy Faust's theme for Dick Allen.",
+  "source_url": "https://www.espn.com.sg/mlb/story/_/id/29705268/how-nancy-faust-organ-set-tone-baseball"
+ },
+ {
+  "name": "Pomp and Circumstance",
+  "year": "1972",
+  "kind": "Entrance",
+  "where": "Yankee Stadium, New York",
+  "detail": "For Sparky Lyle, who asked them to stop.",
+  "source_url": "https://www.mlb.com/news/how-sparky-lyle-launched-closer-entrance-music/c-272813672"
+ },
+ {
+  "name": "Rock and Roll Part 2",
+  "artist": "Gary Glitter",
+  "year": "1976",
+  "kind": "Goal",
+  "where": "Colorado Rockies hockey, Denver",
+  "detail": "Played after goals, then taken up by the Broncos and Nuggets. The NFL dropped it in 2006.",
+  "source_url": "https://vault.si.com/vault/1992/11/30/the-vibes-of-victory-sports-fans-know-that-the-strains-of-rock-and-roll-part-ii-can-turn-chumps-to-champs"
+ },
+ {
+  "name": "Na Na Hey Hey Kiss Him Goodbye",
+  "artist": "Steam",
+  "year": "1977",
+  "kind": "Rally",
+  "where": "Comiskey Park, Chicago",
+  "detail": "Nancy Faust's send-off for a beaten pitcher.",
+  "source_url": "https://www.npr.org/transcripts/nx-s1-5963513"
+ },
+ {
+  "name": "Mickey Mouse Club theme",
+  "year": "1988",
+  "kind": "Joke",
+  "where": "Rosenblatt Stadium, Omaha",
+  "detail": "Got Lambert Bartak ejected, though he may not have meant anything by it.",
+  "source_url": "https://www.foxnews.com/sports/lambert-bartak-longtime-former-organist-for-college-world-series-in-omaha-dies-at-age-94"
+ },
+ {
+  "name": "Wild Thing",
+  "artist": "The Troggs",
+  "year": "1989",
+  "kind": "Entrance",
+  "where": "Wrigley Field, Chicago",
+  "detail": "For Mitch Williams, after the movie Major League.",
+  "source_url": "https://sabr.org/?p=61502"
+ },
+ {
+  "name": "You Can Call Me Al",
+  "artist": "Paul Simon",
+  "year": "1990",
+  "kind": "Joke",
+  "where": "Kingdome, Seattle",
+  "detail": "For Alvin Davis.",
+  "source_url": "https://www.mlb.com/cut4/the-complete-history-of-the-walk-up-song"
+ },
+ {
+  "name": "Bad to the Bone",
+  "year": "1992",
+  "kind": "Joke",
+  "where": "Kingdome, Seattle",
+  "detail": "For Jay Buhner, nicknamed Bone. The year is approximate.",
+  "source_url": "https://www.mlb.com/cut4/the-complete-history-of-the-walk-up-song"
+ },
+ {
+  "name": "Limelight",
+  "artist": "Rush",
+  "year": "1992",
+  "kind": "Walk-up",
+  "where": "Anaheim",
+  "detail": "Requested by Gary DiSarcina after he met the band.",
+  "source_url": "https://www.mlb.com/cut4/the-complete-history-of-the-walk-up-song"
+ },
+ {
+  "name": "Sweet Caroline",
+  "artist": "Neil Diamond",
+  "year": "1997",
+  "kind": "Tradition",
+  "where": "Fenway Park, Boston",
+  "detail": "Played now and then from 1997, every game from 2002.",
+  "source_url": "https://www.mlb.com/news/sweet-caroline-red-sox-fenway-park-history"
+ },
+ {
+  "name": "Hells Bells",
+  "artist": "AC/DC",
+  "year": "1998",
+  "kind": "Entrance",
+  "where": "Qualcomm Stadium, San Diego",
+  "detail": "For Trevor Hoffman.",
+  "source_url": "https://www.mlb.com/cut4/c213796556"
+ },
+ {
+  "name": "Enter Sandman",
+  "artist": "Metallica",
+  "year": "1999",
+  "kind": "Entrance",
+  "where": "Yankee Stadium, New York",
+  "detail": "Chosen for Mariano Rivera by the scoreboard crew.",
+  "source_url": "https://nbcsports.com/mlb/news/yankees-picked-enter-sandman-for-mariano-rivera-because-they-were-copying-trevor-hoffman"
+ },
+ {
+  "name": "God Bless America",
+  "artist": "Irving Berlin",
+  "year": "2001",
+  "kind": "Tradition",
+  "where": "All major league ballparks",
+  "detail": "Added to the seventh-inning stretch after September 11.",
+  "source_url": "https://www.foxnews.com/sports/god-bless-america-and-baseball-10-years-later"
+ },
+ {
+  "name": "Careless Whisper",
+  "artist": "George Michael",
+  "year": "2014",
+  "kind": "Joke",
+  "where": "Oakland",
+  "detail": "For Josh Reddick. Fans brought saxophones.",
+  "source_url": "https://www.foxsports.com/stories/other/as-reddick-uses-popular-80s-ballad-as-at-bat-music"
+ },
+ {
+  "name": "Michael, Row the Boat Ashore",
+  "year": "2015",
+  "kind": "Joke",
+  "where": "Atlanta",
+  "detail": "Matthew Kaminski's greeting for Michael Cuddyer.",
+  "source_url": "https://www.espn.com.au/mlb/story/_/id/13531246/walk-music-sets-tone-baseball"
+ },
+ {
+  "name": "Baby Shark",
+  "artist": "Pinkfong",
+  "year": "2019",
+  "kind": "Walk-up",
+  "where": "Nationals Park, Washington",
+  "detail": "For Gerardo Parra. Elvis Andrus used it first in Texas.",
+  "source_url": "https://www.mlb.com/amp/news/baby-shark-nationals-park-world-series.html"
+ },
+ {
+  "name": "Narco",
+  "year": "2022",
+  "kind": "Entrance",
+  "where": "Citi Field, New York",
+  "detail": "The trumpet entrance of the Mets closer Edwin Diaz.",
+  "source_url": "https://www.nbcsandiego.com/news/sports/edwin-diaz-compares-his-trumpet-entrance-to-mariano-riveras-enter-sandman/3019545/?amp=1"
+ },
+ {
+  "name": "New Ways Always",
+  "year": "2022",
+  "kind": "Tradition",
+  "where": "Jamsil Baseball Stadium, Seoul",
+  "detail": "Park Yong-taek's old cheering song, played at his retirement ceremony with the writers' permission.",
+  "source_url": "https://isplus.com/article/view/isp202207150013"
+ },
+ {
+  "name": "Alouette",
+  "kind": "Entrance",
+  "where": "Madison Square Garden",
+  "detail": "Gladys Goodding's greeting for the Canadiens.",
+  "source_url": "https://www.nhl.com/news/nhl-organists-were-household-names-during-original-six-era"
+ },
+ {
+  "name": "Clancy Lowered the Boom",
+  "kind": "Joke",
+  "where": "Chicago Stadium",
+  "detail": "Al Melgard played it when the referee King Clancy called a penalty.",
+  "source_url": "https://encyclosearch.org/encyclosphere/database/cache/1844a06e787345a1ac201719d09537c995fd130854b2211319cfe1d81a5df306/article.txt"
+ },
+ {
+  "name": "Give My Regards to Broadway",
+  "kind": "Entrance",
+  "where": "Boston Garden",
+  "detail": "John Kiley's greeting for the New York Rangers.",
+  "source_url": "https://www.nhl.com/news/nhl-organists-were-household-names-during-original-six-era"
+ },
+ {
+  "name": "He's So Shy",
+  "kind": "Joke",
+  "where": "Comiskey Park, Chicago",
+  "detail": "For the quiet Harold Baines.",
+  "source_url": "https://www.mlb.com/cut4/the-complete-history-of-the-walk-up-song"
+ },
+ {
+  "name": "Let's Go",
+  "kind": "Rally",
+  "artist": "The Routers",
+  "detail": "The usual suspect behind the clapping pattern heard at games.",
+  "source_url": "https://www.mentalfloss.com/article/59408/where-did-rhythmic-clapping-cheer-baseball-games-come"
+ },
+ {
+  "name": "Mexican Hat Dance",
+  "kind": "Tradition",
+  "where": "Shea Stadium",
+  "detail": "Jane Jarvis's choice for the seventh-inning stretch.",
+  "source_url": "https://en.wikipedia.org/wiki/Jane_Jarvis"
+ },
+ {
+  "name": "My Merry Oldsmobile",
+  "kind": "Entrance",
+  "where": "Boston Garden",
+  "detail": "John Kiley's greeting for Detroit.",
+  "source_url": "https://www.nhl.com/news/nhl-organists-were-household-names-during-original-six-era"
+ },
+ {
+  "name": "Paree, Paree",
+  "kind": "Entrance",
+  "where": "Boston Garden",
+  "detail": "John Kiley played the Bruins on with it.",
+  "source_url": "https://www.nhl.com/news/nhl-organists-were-household-names-during-original-six-era"
+ },
+ {
+  "name": "Pretty Red Wing",
+  "kind": "Entrance",
+  "where": "Madison Square Garden",
+  "detail": "Gladys Goodding's greeting for Detroit.",
+  "source_url": "https://www.nhl.com/news/nhl-organists-were-household-names-during-original-six-era"
+ },
+ {
+  "name": "Rokko Oroshi",
+  "kind": "Tradition",
+  "where": "Koshien Stadium",
+  "detail": "The Hanshin Tigers song, sung before the balloons go up in the seventh inning.",
+  "source_url": "https://japantimes.co.jp/sports/2020/02/07/baseball/japanese-baseball/tigers-fans-asked-abort-balloon-launches-due-coronavirus-threat"
+ },
+ {
+  "name": "Slapshot",
+  "artist": "Ray Castoldi",
+  "kind": "Goal",
+  "where": "Madison Square Garden",
+  "detail": "Played after Rangers goals.",
+  "source_url": "https://www.nhl.com/news/nhl-organists-were-household-names-during-original-six-era"
+ },
+ {
+  "name": "Thank God I'm a Country Boy",
+  "artist": "John Denver",
+  "kind": "Tradition",
+  "where": "Baltimore",
+  "detail": "An Orioles stretch song for years.",
+  "source_url": "https://baseballhall.org/discover/short-stops/stadium-symphonies"
+ },
+ {
+  "name": "The Maple Leaf Forever",
+  "kind": "Entrance",
+  "where": "Boston Garden",
+  "detail": "John Kiley's greeting for Toronto.",
+  "source_url": "https://www.nhl.com/news/nhl-organists-were-household-names-during-original-six-era"
+ },
+ {
+  "name": "Theme from Shaft",
+  "kind": "Walk-up",
+  "where": "St. Louis",
+  "detail": "Requested by Lou Brock, according to the organist Ernie Hays.",
+  "source_url": "https://www.espn.com.au/mlb/story/_/id/13531246/walk-music-sets-tone-baseball"
+ },
+ {
+  "name": "Trojan Warriors, Charge!",
+  "kind": "Rally",
+  "artist": "Tommy Walker and Dick Winslow",
+  "where": "USC football",
+  "detail": "The song built around the fanfare, copyrighted in 1955.",
+  "source_url": "https://www.miaminewtimes.com/?p=40406086"
+ },
+ {
+  "name": "Werewolves of London",
+  "artist": "Warren Zevon",
+  "kind": "Joke",
+  "where": "Seattle",
+  "detail": "For Raul Ibanez.",
+  "source_url": "https://www.heraldnet.com/sports/with-mariners-walk-up-songs-every-nights-a-concert"
+ },
+ {
+  "name": "What Can I Say After I Say I'm Sorry?",
+  "kind": "Joke",
+  "where": "Madison Square Garden",
+  "detail": "Gladys Goodding's choice after a Rangers loss.",
+  "source_url": "https://www.nhl.com/news/nhl-organists-were-household-names-during-original-six-era"
+ },
+ {
+  "name": "Who Let the Dogs Out",
+  "kind": "Walk-up",
+  "detail": "Requested by Chili Davis, who found it added pressure.",
+  "source_url": "https://www.mlb.com/cut4/the-complete-history-of-the-walk-up-song"
+ }
+]

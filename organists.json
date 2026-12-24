@@ -1,0 +1,404 @@
+[
+ {
+  "name": "Ralph Waldo Emerson",
+  "sport": "Several",
+  "venue": "Chicago Stadium",
+  "years": "1929",
+  "detail": "Dedicated the giant Barton organ on August 1, 1929, and played it until Al Melgard was free.",
+  "source_url": "https://journals.shareok.org/theatreorgan/article/download/1636/1615"
+ },
+ {
+  "name": "Al Melgard",
+  "team": "Chicago Blackhawks",
+  "venue": "Chicago Stadium",
+  "years": "1930 to 1974",
+  "sport": "Several",
+  "detail": "House organist on the six-manual Barton. Told by the NHL's president to stop playing Three Blind Mice.",
+  "source_url": "https://www.nhl.com/news/nhl-organists-were-household-names-during-original-six-era"
+ },
+ {
+  "name": "John Kiley",
+  "team": "Boston Red Sox, Bruins and Celtics",
+  "venue": "Fenway Park and Boston Garden",
+  "years": "1941 to 1989",
+  "sport": "Several",
+  "detail": "The answer to Boston's trivia question about who played for all three teams.",
+  "source_url": "https://en.wikipedia.org/wiki/John_Kiley"
+ },
+ {
+  "name": "Ray Nelson",
+  "sport": "Baseball",
+  "team": "Chicago Cubs",
+  "venue": "Wrigley Field",
+  "years": "1941",
+  "detail": "First organist at a major league game, April 26, 1941. Some sources call him Roy.",
+  "source_url": "https://www.nationalgeographic.com/history/article/eighty-years-ago-player-made-baseball-history-organ-player"
+ },
+ {
+  "name": "Gladys Goodding",
+  "sport": "Several",
+  "team": "Brooklyn Dodgers",
+  "venue": "Ebbets Field and Madison Square Garden",
+  "years": "1942 to 1957 with the Dodgers",
+  "detail": "First full-time organist in the major leagues. Also played for the Knicks and the Rangers.",
+  "source_url": "https://sabr.org/journal/article/gladys-goodding-ebbets-field-organ-queen/"
+ },
+ {
+  "name": "Jane Jarvis",
+  "sport": "Baseball",
+  "team": "Milwaukee Braves and New York Mets",
+  "venue": "County Stadium and Shea Stadium",
+  "years": "1954 to the early 1960s, then 1964 to 1979",
+  "detail": "Jazz pianist who also worked for Muzak. Some sources start her Milwaukee years in 1955.",
+  "source_url": "https://www.baseball-reference.com/bullpen/Jane_Jarvis"
+ },
+ {
+  "name": "Ronnie Dale",
+  "team": "Cincinnati Reds",
+  "venue": "Crosley Field",
+  "years": "1957 to 1970",
+  "sport": "Baseball",
+  "detail": "His obituary says he was the first organist thrown out of a game.",
+  "source_url": "https://www.wvxu.org/post/rip-former-reds-organist-ronnie-dale-led-reds-charge"
+ },
+ {
+  "name": "Eddie Layton",
+  "team": "New York Yankees",
+  "venue": "Yankee Stadium",
+  "years": "1967 to 2003",
+  "sport": "Baseball",
+  "detail": "Played a Hammond Colonnade wired into the public address system.",
+  "source_url": "https://local802afm.org/allegro/articles/the-star-of-the-stadium"
+ },
+ {
+  "name": "Fernand Lapierre",
+  "team": "Montreal Expos",
+  "venue": "Jarry Park and Olympic Stadium",
+  "years": "From 1969, with a break in 1972",
+  "sport": "Baseball",
+  "detail": "Discovered playing in a mall across from the Forum. Released an album of his ballpark music.",
+  "source_url": "https://sabr.org/chapter/quebec-chapter-meeting-recap-11-7-2015/"
+ },
+ {
+  "name": "Bob Creed",
+  "team": "Chicago White Sox",
+  "venue": "Comiskey Park",
+  "years": "Until 1970",
+  "sport": "Baseball",
+  "detail": "Nancy Faust's predecessor.",
+  "source_url": "https://en.wikipedia.org/wiki/Nancy_Faust"
+ },
+ {
+  "name": "Nancy Faust",
+  "team": "Chicago White Sox, Bulls and Blackhawks",
+  "venue": "Comiskey Park and its successor",
+  "years": "1970 to 2010",
+  "sport": "Several",
+  "detail": "Gave White Sox batters their own songs and started the Na Na Hey Hey sing-along in 1977.",
+  "source_url": "https://www.espn.com.sg/mlb/story/_/id/29705268/how-nancy-faust-organ-set-tone-baseball"
+ },
+ {
+  "name": "Paul Cartier",
+  "team": "New York Islanders and New York Yankees",
+  "venue": "Nassau Coliseum",
+  "years": "1970s to 1985, and from 2004",
+  "sport": "Several",
+  "detail": "Started as a fill-in. Was also an air traffic controller.",
+  "source_url": "https://frontofficesports.com/article/sports-organists-are-still-thriving-in-the-era-of-raucous-arena-music/"
+ },
+ {
+  "name": "Toby Wright",
+  "team": "New York Yankees",
+  "venue": "Yankee Stadium",
+  "years": "Documented 1972",
+  "sport": "Baseball",
+  "detail": "Played Pomp and Circumstance for Sparky Lyle.",
+  "source_url": "https://www.mlb.com/news/how-sparky-lyle-launched-closer-entrance-music/c-272813672"
+ },
+ {
+  "name": "John Ralph Fraser",
+  "team": "Toronto Maple Leafs",
+  "venue": "Maple Leaf Gardens",
+  "years": "1973 to 1983",
+  "sport": "Hockey",
+  "detail": "Also a vibraphonist, composer and arranger.",
+  "source_url": "https://www.nhl.com/news/nhl-organists-were-household-names-during-original-six-era"
+ },
+ {
+  "name": "Lambert Bartak",
+  "team": "Omaha Royals and the College World Series",
+  "venue": "Rosenblatt Stadium",
+  "years": "1973 to 2002 with the Royals",
+  "sport": "Baseball",
+  "detail": "Ejected on May 26, 1988, for the Mickey Mouse Club theme. First played the College World Series in 1955 and retired in 2010.",
+  "source_url": "https://www.foxnews.com/sports/lambert-bartak-longtime-former-organist-for-college-world-series-in-omaha-dies-at-age-94"
+ },
+ {
+  "name": "Diane Bibaud",
+  "team": "Montreal Canadiens",
+  "venue": "Montreal Forum and Bell Centre",
+  "years": "From the mid-1980s",
+  "sport": "Hockey",
+  "detail": "Knocked on the general manager's door in 1985.",
+  "source_url": "https://amp.cbc.ca/news/canada/montreal/canadiens-organist-diane-bibaud-bell-centre-1.5411719"
+ },
+ {
+  "name": "Ron Harry",
+  "team": "Boston Celtics and Boston Bruins",
+  "venue": "Boston Garden and FleetCenter",
+  "years": "From 1984",
+  "sport": "Several",
+  "detail": "Followed Kiley. Left the Bruins in 1995 and stayed with the Celtics.",
+  "source_url": "https://groups.google.com/g/alt.obituaries/c/-Tmo_n6jnUw"
+ },
+ {
+  "name": "Frank Charles",
+  "team": "Milwaukee Brewers",
+  "years": "Until 1986",
+  "sport": "Baseball",
+  "detail": "The bench stayed empty for years after he retired.",
+  "source_url": "https://www.dailyherald.com/?p=965552"
+ },
+ {
+  "name": "Gary Pressy",
+  "team": "Chicago Cubs",
+  "venue": "Wrigley Field",
+  "years": "1987 to 2019",
+  "sport": "Baseball",
+  "detail": "Credited with 2,679 consecutive games.",
+  "source_url": "https://www.nationalgeographic.com/history/article/eighty-years-ago-player-made-baseball-history-organ-player"
+ },
+ {
+  "name": "Helen Dell",
+  "team": "Los Angeles Dodgers",
+  "venue": "Dodger Stadium",
+  "years": "Until 1987",
+  "sport": "Baseball",
+  "detail": "Retired after 15 years and was followed by Nancy Bea Hefley.",
+  "source_url": "https://en.wikipedia.org/wiki/Nancy_Bea"
+ },
+ {
+  "name": "Nancy Bea Hefley",
+  "team": "Los Angeles Dodgers",
+  "venue": "Dodger Stadium",
+  "years": "1988 to 2015",
+  "sport": "Baseball",
+  "detail": "Succeeded Helen Dell. Offered a lifetime contract after she said she no longer fit in.",
+  "source_url": "https://sports.yahoo.com/article/longtime-los-angeles-dodgers-organist-051154628.html"
+ },
+ {
+  "name": "Ray Castoldi",
+  "team": "New York Rangers and New York Knicks",
+  "venue": "Madison Square Garden",
+  "years": "From 1989",
+  "sport": "Several",
+  "detail": "Hired from nightclub work. Runs the building's music as well as the organ.",
+  "source_url": "https://ny1.com/nyc/all-boroughs/news/2025/05/09/man-behind-music-at-knicks-games"
+ },
+ {
+  "name": "Bobby Freeman",
+  "team": "Arizona Diamondbacks",
+  "years": "From 1998",
+  "sport": "Baseball",
+  "detail": "Also worked for the Phoenix Firebirds, Suns and Coyotes.",
+  "source_url": "https://frontofficesports.com/article/sports-organists-are-still-thriving-in-the-era-of-raucous-arena-music/"
+ },
+ {
+  "name": "Bruce Anderson",
+  "team": "Washington Capitals",
+  "venue": "MCI Center",
+  "years": "1999 to 2022",
+  "sport": "Hockey",
+  "detail": "Demonstrated an organ to the arena's buyers and was hired to play it.",
+  "source_url": "https://www.thebanner.com/community/local-news/i-had-a-great-time-lutherville-resident-looks-back-on-22-seasons-as-organist-for-the-washington-capitals-3TZKESOUYNEVPA3VXWKRHYFYPU/"
+ },
+ {
+  "name": "Pete Cannarozzi",
+  "team": "New Jersey Devils",
+  "venue": "Prudential Center",
+  "years": "From 2001",
+  "sport": "Hockey",
+  "detail": "Has played more than 1,000 NHL games.",
+  "source_url": "https://www.nhl.com/news/nhl-organists-were-household-names-during-original-six-era"
+ },
+ {
+  "name": "Dean Rosko",
+  "team": "Milwaukee Brewers",
+  "years": "From about 2002",
+  "sport": "Baseball",
+  "detail": "Hired after an informal fan forum.",
+  "source_url": "https://www.dailyherald.com/?p=965552"
+ },
+ {
+  "name": "Andrew Crowley",
+  "team": "St. Paul Saints",
+  "years": "From 2003",
+  "sport": "Baseball",
+  "detail": "Plays a Hammond SKX Pro.",
+  "source_url": "https://artists.hammondorganco.com/?p=44194"
+ },
+ {
+  "name": "Josh Kantor",
+  "team": "Boston Red Sox",
+  "venue": "Fenway Park",
+  "years": "From 2003",
+  "sport": "Baseball",
+  "detail": "Takes requests during games.",
+  "source_url": "https://www.npr.org/2025/01/24/1226561697/sense-of-place-boston-meet-the-man-behind-the-fenway-park-soundtrack"
+ },
+ {
+  "name": "Matthew Kaminski",
+  "team": "Atlanta Braves",
+  "venue": "Truist Park",
+  "years": "From 2009",
+  "sport": "Baseball",
+  "detail": "Takes fan suggestions for music to greet visiting batters.",
+  "source_url": "https://www.mlb.com/news/braves-organist-matthew-kaminski-plays-for-the-fans"
+ },
+ {
+  "name": "Ernie Hays",
+  "team": "St. Louis Cardinals",
+  "years": "40 years, retired 2010",
+  "sport": "Baseball",
+  "detail": "Said Lou Brock asked him for the theme from Shaft.",
+  "source_url": "https://www.espn.com.au/mlb/story/_/id/13531246/walk-music-sets-tone-baseball"
+ },
+ {
+  "name": "Jeremy Boyer",
+  "team": "St. Louis Cardinals",
+  "years": "From 2011",
+  "sport": "Baseball",
+  "detail": "Has a large following on TikTok.",
+  "source_url": "https://defector.com/the-stadium-organ-is-alive-and-as-goofy-as-ever"
+ },
+ {
+  "name": "Lori Moreland",
+  "team": "Chicago White Sox",
+  "years": "From 2011",
+  "sport": "Baseball",
+  "detail": "Played a Roland Atelier AT-900 and took cues through a headset.",
+  "source_url": "https://www.wfmt.com/2018/09/06/meet-organist-lori-moreland-one-of-the-chicago-white-soxs-most-valuable-players/"
+ },
+ {
+  "name": "Tabitha Barattini",
+  "team": "Miami Marlins",
+  "years": "From 2014",
+  "sport": "Baseball",
+  "detail": "One of the few women in the job.",
+  "source_url": "https://defector.com/the-stadium-organ-is-alive-and-as-goofy-as-ever"
+ },
+ {
+  "name": "Dieter Ruehle",
+  "team": "Los Angeles Dodgers and Los Angeles Kings",
+  "venue": "Dodger Stadium",
+  "years": "Dodgers from 2016",
+  "sport": "Several",
+  "detail": "In his 30th season with the Kings in 2025.",
+  "source_url": "https://abc30.com/post/how-organist-dieter-ruehle-became-dodgers-kings-staple/16165219"
+ },
+ {
+  "name": "Larry Olsen",
+  "team": "Carolina Hurricanes",
+  "venue": "PNC Arena",
+  "years": "Until 2018",
+  "sport": "Hockey",
+  "detail": "Recorded his best-used phrases before retiring.",
+  "source_url": "https://www.visitraleigh.com/plan-a-trip/visitraleigh-insider-blog/post/carolina-hurricanes-in-game-music-dj-pnc-arena/"
+ },
+ {
+  "name": "John Benedeck",
+  "team": "Chicago Cubs",
+  "venue": "Wrigley Field",
+  "years": "After 2019",
+  "sport": "Baseball",
+  "detail": "One of two organists hired to replace Gary Pressy.",
+  "source_url": "https://defector.com/the-stadium-organ-is-alive-and-as-goofy-as-ever"
+ },
+ {
+  "name": "Josh Langhoff",
+  "team": "Chicago Cubs",
+  "venue": "Wrigley Field",
+  "years": "After 2019",
+  "sport": "Baseball",
+  "detail": "Shares the job with John Benedeck. Also a church organist.",
+  "source_url": "https://defector.com/the-stadium-organ-is-alive-and-as-goofy-as-ever"
+ },
+ {
+  "name": "Dustin Tatro",
+  "team": "Texas Rangers",
+  "years": "2020 to 2023",
+  "sport": "Baseball",
+  "detail": "Replaced by recorded guitar covers.",
+  "source_url": "https://defector.com/the-stadium-organ-is-alive-and-as-goofy-as-ever"
+ },
+ {
+  "name": "Ben Wooley (Benny Drawbars)",
+  "team": "Seattle Kraken",
+  "venue": "Climate Pledge Arena",
+  "years": "From 2022",
+  "sport": "Hockey",
+  "detail": "Builds organs by day.",
+  "source_url": "https://frontofficesports.com/article/sports-organists-are-still-thriving-in-the-era-of-raucous-arena-music/"
+ },
+ {
+  "name": "Dave Calendine",
+  "team": "Detroit Tigers",
+  "years": "From 2024",
+  "sport": "Baseball",
+  "detail": "The team's first live organist in its current park.",
+  "source_url": "https://defector.com/the-stadium-organ-is-alive-and-as-goofy-as-ever"
+ },
+ {
+  "name": "Fred Costello",
+  "team": "Rochester Red Wings",
+  "years": "Over 3,400 games by 2025",
+  "sport": "Baseball",
+  "detail": "By his own count, the 2025 home opener was his 3,458th game with the club.",
+  "source_url": "https://www.milb.com/rochester/news/fred-costello"
+ },
+ {
+  "name": "Clarence Bosch",
+  "sport": "Baseball",
+  "team": "Milwaukee Braves",
+  "venue": "County Stadium",
+  "detail": "Stand-in who lost the job for playing \"Three Blind Mice\" whenever he disagreed with the umpires.",
+  "source_url": "https://sabr.org/node/30733"
+ },
+ {
+  "name": "Ed Alstrom",
+  "team": "New York Yankees",
+  "venue": "Yankee Stadium",
+  "sport": "Baseball",
+  "detail": "Plays in socks. Also a church organist.",
+  "source_url": "https://www.cbsnews.com/newyork/news/yankee-stadium-organ-player-ed-alstrom"
+ },
+ {
+  "name": "Matt Van Hoose",
+  "team": "Washington Nationals",
+  "sport": "Baseball",
+  "detail": "Has a doctorate in piano performance.",
+  "source_url": "https://www.nationalgeographic.com/history/article/eighty-years-ago-player-made-baseball-history-organ-player"
+ },
+ {
+  "name": "Ron Bogda",
+  "sport": "Several",
+  "venue": "Chicago Stadium",
+  "detail": "Al Melgard's regular assistant in 1969.",
+  "source_url": "https://journals.shareok.org/theatreorgan/article/download/1636/1615"
+ },
+ {
+  "name": "Vince Lascheid",
+  "team": "Pittsburgh Pirates",
+  "sport": "Baseball",
+  "detail": "His recordings were still in use more than ten years after his death.",
+  "source_url": "https://www.nationalgeographic.com/history/article/eighty-years-ago-player-made-baseball-history-organ-player"
+ },
+ {
+  "name": "Wilbur Snapp",
+  "team": "Clearwater Phillies",
+  "venue": "Jack Russell Stadium",
+  "sport": "Baseball",
+  "detail": "Ejected on June 26, 1985, for Three Blind Mice.",
+  "source_url": "https://sabr.org/journal/article/interview-with-umpire-observer-kevin-oconnor/"
+ }
+]

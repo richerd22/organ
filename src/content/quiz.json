@@ -1,0 +1,98 @@
+[
+ {
+  "q": "Why did Ray Nelson have to stop playing at Wrigley Field in 1941?",
+  "options": [
+   "Rain",
+   "The umpires complained",
+   "Radio microphones would pick up the songs",
+   "He ran out of songs"
+  ],
+  "answer": 2,
+  "why": "Broadcasters were boycotting ASCAP's songs that year.",
+  "section": "first"
+ },
+ {
+  "q": "Which arena had an organ first?",
+  "options": [
+   "Chicago Stadium",
+   "Minneapolis Arena",
+   "Madison Square Garden",
+   "Boston Garden"
+  ],
+  "answer": 1,
+  "why": "A trade paper reported a Wurlitzer finished there in October 1928.",
+  "section": "arenas"
+ },
+ {
+  "q": "Why was the noise case against the Dodgers' organ thrown out?",
+  "options": [
+   "The neighbor was hard of hearing",
+   "The neighbor moved",
+   "The organ was too quiet",
+   "The judge was a Dodgers fan"
+  ],
+  "answer": 0,
+  "why": "Two accounts agree on that ending.",
+  "section": "goodding"
+ },
+ {
+  "q": "What did the Dodgers sell 20,000 of in 1959?",
+  "options": [
+   "Kazoos",
+   "Toy trumpets",
+   "Bugles",
+   "Sheet music"
+  ],
+  "answer": 1,
+  "why": "They cost $1.50 and played one tune.",
+  "section": "charge"
+ },
+ {
+  "q": "How did students do when asked to tell a Hammond from a pipe organ?",
+  "options": [
+   "Nearly all right",
+   "Nearly all wrong",
+   "About half right",
+   "They refused"
+  ],
+  "answer": 2,
+  "why": "That is the same as guessing.",
+  "section": "hammond"
+ },
+ {
+  "q": "What did Lambert Bartak play that got him ejected in 1988?",
+  "options": [
+   "Three Blind Mice",
+   "The funeral march",
+   "Charge!",
+   "The Mickey Mouse Club theme"
+  ],
+  "answer": 3,
+  "why": "His son said he didn't know why he was being thrown out.",
+  "section": "ejected"
+ },
+ {
+  "q": "Who picked Enter Sandman for Mariano Rivera?",
+  "options": [
+   "Rivera",
+   "The Yankees' scoreboard crew",
+   "Metallica",
+   "The fans"
+  ],
+  "answer": 1,
+  "why": "A freelancer brought the CD from home.",
+  "section": "walkup"
+ },
+ {
+  "q": "Which team did 21 Korean songwriters sue in 2018?",
+  "options": [
+   "LG Twins",
+   "Doosan Bears",
+   "Samsung Lions",
+   "Kia Tigers"
+  ],
+  "answer": 2,
+  "why": "On appeal the composers won on one point, credit.",
+  "section": "world"
+ }
+]

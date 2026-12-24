@@ -59,7 +59,7 @@ English summaries tend to stop in February 2019, when the Seoul Central District
 | Should composers have been credited? | Yes, and the club had not done it[^four-isplus] |
 | Price | 500,000 won per song per year of use[^four-isplus] |
 
-Samsung appealed to the Supreme Court and then withdrew, so the ruling stood. The court had suggested putting names on the scoreboard. The LG Twins now do that when a relief pitcher comes in to his music.[^four-isplus] What an American team pays for, and to whom, is in [the money chapter](/money/).
+Samsung appealed to the Supreme Court and then withdrew, so the ruling stood.[^four-krscholar] The court had suggested putting names on the scoreboard. The LG Twins now do that when a relief pitcher comes in to his music.[^four-isplus] What an American team pays for, and to whom, is in [the money chapter](/money/).
 
 ### Is there anything like a stadium organist in cricket?
 

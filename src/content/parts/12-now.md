@@ -4,7 +4,7 @@
 
 ### How many MLB teams have a live organist?
 
-The most recent number with a source behind it is nine. That was an SFGate count from 2023, repeated by ESPN in April 2025, and it covers full-time organists.[^four-espn] Other counts are higher:
+The number repeated most often is nine. That was an SFGate count from 2023, repeated by ESPN in April 2025, and it covers full-time organists.[^four-espn] Other counts are higher:
 
 | When | Who | Count |
 |---|---|---|
@@ -51,7 +51,7 @@ Both lists are longer than you'd expect, and Texas is on both. The Rangers hired
 - **Dropped it:** the Los Angeles Angels in the mid-2000s, the Hurricanes in 2018, the Capitals in 2022, and the Rangers.[^four-defector][^four-raleigh][^four-banner]
 - **Brought it back:** the Detroit Red Wings in 2009, after more than 20 years without one, and the Detroit Tigers in 2024, for the first time since they moved into their current park in 2000.[^four-wporganist][^four-defector]
 
-The low point was around 2005, when longtime players were retiring and scoreboards with video had taken over the breaks.[^four-wporganist] Nancy Faust of the Chicago White Sox expected ballpark organists to die out, by one account.[^four-scripps17] She has since been proved wrong in person. She came out of retirement in 2025 to play six Sunday games.[^three-soxpress]
+The low point was the middle of the 2000s, when some teams swapped the player for recordings.[^four-defector] Nancy Faust of the Chicago White Sox expected ballpark organists to die out, by one account.[^four-scripps17] She has since been proved wrong in person. She came out of retirement in 2025 to play six Sunday games.[^three-soxpress]
 
 Having an organ doesn't guarantee much time on it. Programmed music now fills most gaps, including the ones between pitches.[^four-fos] In 2026 the Mets had live DJs, a host, dancers and a light show in the sixth inning.[^four-tsn]
 

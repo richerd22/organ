@@ -282,7 +282,7 @@
   "title": "Is there organ music at games outside the United States?",
   "short": "Yes, in Canada, where Montreal has had well-known organists in both hockey and baseball. In Japan and South Korea the job of filling the quiet parts goes to the crowd, which sings a separate song for each batter. Japan does it with trumpets and drums. Korea's songs were so often borrowed from pop hits that 21 songwriters took a team to court, and the result was more complicated than the version usually told in English.",
   "url": "https://organ.cold.fyi/world/",
-  "words": 1397,
+  "words": 1398,
   "sources": [
    17,
    94,
@@ -310,7 +310,8 @@
    177,
    178,
    179,
-   180
+   180,
+   181
   ]
  },
  {
@@ -319,7 +320,7 @@
   "title": "Who pays for the music at a game?",
   "short": "The team or the building pays, through yearly licenses from the groups that represent songwriters. Those licenses cover the organist and the loudspeakers alike. In the United States the money goes to the people who wrote the song, and the singer and the record label generally get nothing from the stadium. A dispute over the same kind of license is why the first organ at Wrigley Field had to stop before the game began. This is general information, not legal advice.",
   "url": "https://organ.cold.fyi/money/",
-  "words": 1362,
+  "words": 1340,
   "sources": [
    1,
    3,
@@ -328,7 +329,6 @@
    162,
    175,
    176,
-   181,
    182,
    183,
    184,
@@ -351,7 +351,9 @@
    201,
    202,
    203,
-   204
+   204,
+   205,
+   206
   ]
  },
  {
@@ -360,7 +362,7 @@
   "title": "Which teams still have an organist?",
   "short": "In baseball, somewhere between nine and a bit over half of the 30 major league teams, depending on who counted and what they counted. In hockey it was most of the league at the last published count, in 2022. The organ nearly went out in the early 2000s, came back, and is still being cut in some buildings while others hire. The players who have the job now tend to take requests by phone.",
   "url": "https://organ.cold.fyi/now/",
-  "words": 1289,
+  "words": 1282,
   "sources": [
    1,
    2,
@@ -368,9 +370,7 @@
    48,
    96,
    159,
-   202,
-   205,
-   206,
+   204,
    207,
    208,
    209,
@@ -392,7 +392,9 @@
    225,
    226,
    227,
-   228
+   228,
+   229,
+   230
   ]
  }
 ]

@@ -18,11 +18,11 @@ That was the reason the first big league ballpark organ fell silent. On April 26
 
 ### What did the 1941 radio boycott have to do with it?
 
-It explains why ASCAP was the word that mattered. ASCAP had raised what it charged broadcasters by 448 percent between 1931 and 1939, by one count, and then tried to double its fees.[^four-wpboycott] The networks refused. They founded BMI to supply other music, and from January 1 to October 29, 1941, no ASCAP song went out on NBC or CBS radio.[^four-wpboycott] More than a million tunes disappeared from the air, more or less overnight.[^four-radioworld]
+It explains why ASCAP was the word that mattered. It wanted a steep rise in what broadcasters paid. The broadcasters refused and set up BMI to supply other music.[^four-oregon] The boycott ran from January 1 to October 29, 1941.[^four-onetube] More than a million tunes disappeared from the air, more or less overnight.[^four-radioworld]
 
 Nelson sat down at the Wrigley Field organ in the fourth month of that, with radio microphones due to go live half an hour before the game.[^four-grunge]
 
-*National Geographic*, retelling the day in 2021, says the missing permission was BMI's.[^four-natgeo] The *Tribune* line says ASCAP, and it is the one from 1941.[^four-grunge] It also fits better, since BMI was the broadcasters' own supplier.[^four-wpboycott]
+*National Geographic*, retelling the day in 2021, says the missing permission was BMI's.[^four-natgeo] The *Tribune* line says ASCAP, and it is the one from 1941.[^four-grunge] It also fits better, since BMI was the broadcasters' own supplier.[^four-oregon]
 
 Nelson promised to put together a program free of copyright trouble, and asked fans for ideas.[^four-grunge] The organ was gone after two games and Wrigley Field didn't have another until 1967.[^four-wporganist] Whether the licensing trouble was the reason isn't settled. *National Geographic* says it is not clear why the organ vanished.[^four-natgeo] The rest of the story is in [the chapter on the first organ](/first/).
 

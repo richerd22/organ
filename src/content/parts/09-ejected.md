@@ -12,7 +12,7 @@ These are the people known to have been ejected over what came out of the speake
 |---|---|---|---|
 | Undated, 1957 to 1970 | Ronnie Dale, Cincinnati | Organist | "Charge!" music, according to his obituary[^two-dale] |
 | June 26, 1985 | Wilbur Snapp, Clearwater | Organist | "Three Blind Mice"[^two-sabroc] |
-| May 26, 1988 | Lambert Bartak, Omaha | Organist | "Mickey Mouse Club" theme[^two-wikibartak] |
+| May 26, 1988 | Lambert Bartak, Omaha | Organist | "Mickey Mouse Club" theme[^two-foxbartak][^two-wikibartak] |
 | 1995 | An announcer in Abilene, Texas | Announcer | Thanked an eyeglass maker during an argument[^two-br] |
 | August 1, 2012 | Derek Dye, Daytona | Music intern | "Three Blind Mice," from a recording[^two-milbout] |
 
@@ -26,7 +26,7 @@ Snapp was 64, a self-taught player who had run a music store in Ohio before he m
 
 ### Was Snapp the only one?
 
-No. Lambert Bartak had been ejected 15 years earlier, on May 26, 1988, at Rosenblatt Stadium in Omaha.[^two-wikibartak]
+No. Lambert Bartak followed three years later,[^two-foxbartak] on May 26, 1988, at Rosenblatt Stadium in Omaha.[^two-wikibartak]
 
 The Omaha Royals' catcher argued a call at the plate with the umpire Ángel Hernández, and the manager joined in.[^two-wikibartak] Bartak played the theme from "The Mickey Mouse Club." The crew chief, Tony Maners, decided this was derogatory music and ejected him. Maners said afterward that he had thrown out public address people before.[^two-br]
 

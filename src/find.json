@@ -1,0 +1,105 @@
+{
+ "name": "The Organ",
+ "titles": {
+  "arenas": "Why hockey arenas had organs",
+  "ballgame": "The seventh-inning stretch: who started it",
+  "charge": "Who wrote the \"Charge!\" fanfare",
+  "ejected": "Organists thrown out of baseball games",
+  "faust": "Nancy Faust and the start of walk-up music",
+  "first": "The first organ at a baseball game",
+  "goodding": "Gladys Goodding: the Ebbets Field organist",
+  "hammond": "How a stadium organ works",
+  "money": "Who pays for music at sports games",
+  "now": "Which MLB and NHL teams still have an organist",
+  "walkup": "How walk-up songs work",
+  "world": "Organs and cheering at games outside the US"
+ },
+ "noticed": [
+  [
+   "Da da da DAT da DAAA. Charge!",
+   "/charge/#who-wrote-the-charge-fanfare"
+  ],
+  [
+   "The umpire threw out the organist",
+   "/ejected/#has-an-umpire-ever-ejected-an-organist"
+  ],
+  [
+   "Everyone stood up in the seventh",
+   "/ballgame/#who-started-the-seventh-inning-stretch"
+  ],
+  [
+   "Is that a real person playing?",
+   "/now/#how-many-mlb-teams-have-a-live-organist"
+  ],
+  [
+   "Na na na na, hey hey hey",
+   "/faust/#why-does-the-crowd-sing-na-na-hey-hey-kiss-him-goodbye"
+  ],
+  [
+   "The song started late",
+   "/hammond/#is-there-a-delay-between-the-keys-and-the-seats"
+  ],
+  [
+   "He walks in to Metallica",
+   "/walkup/#did-mariano-rivera-choose-enter-sandman"
+  ],
+  [
+   "Why Sweet Caroline?",
+   "/ballgame/#why-do-red-sox-fans-sing-sweet-caroline-in-the-eighth"
+  ],
+  [
+   "They don't play that one anymore",
+   "/money/#why-did-teams-stop-playing-rock-and-roll-part-2"
+  ],
+  [
+   "The organ stopped a riot",
+   "/arenas/#did-the-organ-really-stop-a-riot"
+  ],
+  [
+   "Who picked that song?",
+   "/walkup/#who-picks-a-player-s-walk-up-song"
+  ],
+  [
+   "Fans in Japan sing for nine innings",
+   "/world/#where-did-japanese-baseball-cheering-come-from"
+  ]
+ ],
+ "headings": {
+  "ejected": {
+   "was-snapp-the-only-one": "Was Wilbur Snapp the only organist ejected?"
+  },
+  "charge": {
+   "how-did-he-come-up-with-it": "How did the \"Charge!\" fanfare come about?"
+  },
+  "goodding": {
+   "how-did-she-get-into-sports": "How did Gladys Goodding get into sports?"
+  }
+ },
+ "also": {},
+ "nextdoor": {
+  "arenas": [
+   {
+    "at": "why-did-hockey-arenas-have-organs-at-all",
+    "name": "The Horn",
+    "url": "https://horn.cold.fyi/goal/#what-does-the-horn-at-the-end-of-a-period-mean",
+    "text": "What does the horn at the end of a period mean?"
+   }
+  ],
+  "hammond": [
+   {
+    "at": "what-is-a-leslie-speaker",
+    "name": "The Stack",
+    "url": "https://stack.cold.fyi/speakers/#what-is-a-compression-driver-and-why-put-a-horn-on-it",
+    "text": "What is a compression driver, and why put a horn on it?"
+   }
+  ],
+  "walkup": [
+   {
+    "at": "why-do-closers-have-entrance-music",
+    "name": "The Horn",
+    "url": "https://horn.cold.fyi/goal/#what-plays-after-the-horn",
+    "text": "What plays after the goal horn?"
+   }
+  ]
+ }
+}
